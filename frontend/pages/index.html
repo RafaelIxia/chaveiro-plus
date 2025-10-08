@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- Define o idioma da página como português do Brasil -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaveiro Plus</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+
+
+<body>
+    <h1>Cadastro de Produtos</h1> <!--Título principal da página-->
+
+    <h2>Cadastrar novo produto</h2> <!--Subtítulo para o formulário de cadastro-->
+    <form id="form-produto">
+        <div id="mensagem"></div> <!--Div para exibir mensagens de sucesso ou erro-->
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="text" id="tipo" placeholder="Tipo" required>
+        <input type="number" id="preco" placeholder="Preço" required step="0.01">
+        <input type="number" id="quantidade" placeholder="Quantidade" required>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="lista-produtos"></div> <!--Div onde a lista de produtos será exibida-->
+    <table id="tabela-produtos">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Tipo</th>
+                <th>Preço</th>
+                <th>Quantidade</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Os produtos serão inseridos aqui via JavaScript -->
+        </tbody>
+    </table>
+
+
+    <script src="../components/script.js"></script> <!--Link para o arquivo JavaScript externo-->
+</body>
+
+</html>
